@@ -1,0 +1,16 @@
+{
+  "name": "sachaapi",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@fastify/cors": "^11.1.0",
+    "@fastify/multipart": "^9.3.0",
+    "better-sqlite3": "^12.4.1",
+    "fastify": "^5.6.1"
+  }
+}
